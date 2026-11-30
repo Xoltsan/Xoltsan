@@ -1,5 +1,6 @@
 <div align="center">
-  <img height="250" alt="Furina" src="https://media1.tenor.com/m/Z51-1X6v19kAAAAC/furina-genshin-impact.gif">
+  <img height="220" alt="Furina 1" src="https://upload-os-bbs.hoyolab.com/upload/2025/03/20/367136750/79b86d1e49c39b2af5c01cd8969956c9_1544519384178725458.gif">
+  <img height="220" alt="Furina 2" src="https://i.pinimg.com/originals/2f/43/76/2f437614d7fa7239696a8b34d5e41769.gif">
   <h3>Just an ordinary man. 💧</h3>
 </div>
 
